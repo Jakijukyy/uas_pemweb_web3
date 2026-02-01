@@ -4,11 +4,13 @@
 **Dosen:** Restiadi Bayu Taruno, S.T., M.Eng.  
 
 
+
 ##  Identitas Mahasiswa
 * **Nama:** [Muhammad Dzaki Yoga Pratama]
 * **NIM:** [241111066]
 * **Kelas:** [B]
 * **Prodi:** Informatika
+
 
 
 ##  Deskripsi Proyek
@@ -19,6 +21,7 @@ Aplikasi ini mensimulasikan platform donasi sederhana di mana pengguna dapat:
 2.  Menghubungkan dompet digital (MetaMask).
 3.  Melihat saldo ETH di dompet mereka.
 4.  Melihat total donasi yang tercatat di Smart Contract (Jaringan Sepolia Testnet).
+
 
 
 ##  Teknologi yang Digunakan
@@ -37,6 +40,7 @@ Aplikasi ini mensimulasikan platform donasi sederhana di mana pengguna dapat:
 * **Solidity:** Bahasa pemrograman Smart Contract.
 * **Remix IDE:** Tools untuk deploy contract.
 * **Sepolia Testnet:** Jaringan Ethereum untuk testing.
+
 
 
 ##  Fitur Utama
@@ -59,3 +63,29 @@ Aplikasi ini mensimulasikan platform donasi sederhana di mana pengguna dapat:
     * Indikator Error (Alert) jika koneksi wallet gagal atau API mati.
 
 
+
+##  Prasyarat (Prerequisites)
+
+Sebelum menjalankan proyek ini, pastikan Anda telah menginstal/memiliki:
+1.  **Node.js** (Versi 16 atau terbaru) & **npm**.
+2.  Browser dengan ekstensi **MetaMask**.
+3.  Akun MetaMask yang terhubung ke **Jaringan Sepolia**.
+4.  (Opsional) Sedikit saldo **Sepolia ETH** (bisa didapat dari faucet) untuk testing transaksi, meskipun untuk *read-only* tidak diperlukan gas fee.
+
+
+
+##  Langkah Instalasi & Menjalankan
+
+Ikuti langkah-langkah berikut secara berurutan:
+
+### 1. Clone Repository
+```bash
+git clone [https://github.com/Jakijukyy/uas_pemweb_web3.git)
+
+### 2. Buka di vscode
+
+### 3. Jalankan backend
+cd backend ketikkan "node server.js"
+
+### 4. Jalankan frontend
+cd frontend "npm run dev"
