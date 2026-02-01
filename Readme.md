@@ -3,12 +3,12 @@
 **Mata Kuliah:** Pemrograman Web (INF2101)  
 **Dosen:** Restiadi Bayu Taruno, S.T., M.Eng.  
 
-
+---
 
 ##  Identitas Mahasiswa
-* **Nama:** [Muhammad Dzaki Yoga Pratama]
-* **NIM:** [241111066]
-* **Kelas:** [B]
+* **Nama:** Muhammad Dzaki Yoga Pratama
+* **NIM:** 241111066
+* **Kelas:** B
 * **Prodi:** Informatika
 
 
@@ -17,10 +17,10 @@
 Proyek ini adalah aplikasi web Full-Stack yang menggabungkan teknologi **Web2 (Node.js/Express)** dan **Web3 (Blockchain Ethereum)**. Aplikasi ini bertujuan untuk mendemonstrasikan bagaimana sebuah website dapat berinteraksi dengan API tradisional sekaligus membaca data dari Smart Contract di jaringan blockchain.
 
 Aplikasi ini mensimulasikan platform donasi sederhana di mana pengguna dapat:
-1.  Melihat riwayat transaksi (dari Database/API Server).
-2.  Menghubungkan dompet digital (MetaMask).
-3.  Melihat saldo ETH di dompet mereka.
-4.  Melihat total donasi yang tercatat di Smart Contract (Jaringan Sepolia Testnet).
+1. Melihat riwayat transaksi (dari Database/API Server).
+2. Menghubungkan dompet digital (MetaMask).
+3. Melihat saldo ETH di dompet mereka.
+4. Melihat total donasi yang tercatat di Smart Contract (Jaringan Sepolia Testnet).
 
 
 
@@ -45,20 +45,20 @@ Aplikasi ini mensimulasikan platform donasi sederhana di mana pengguna dapat:
 
 ##  Fitur Utama
 
-1.  **Integrasi MetaMask**
+1. **Integrasi MetaMask**
     * Tombol "Connect Wallet" yang mendeteksi ekstensi MetaMask.
     * Menampilkan alamat akun (Account Address) yang sedang aktif.
     * Menampilkan saldo (Balance) akun dalam satuan ETH.
     
-2.  **Interaksi Smart Contract**
+2. **Interaksi Smart Contract**
     * Membaca data `totalDonations` langsung dari blockchain secara *real-time*.
     * Konversi satuan Wei ke Ether secara otomatis.
 
-3.  **Backend API Consumption**
+3. **Backend API Consumption**
     * Mengambil data dummy transaksi dari endpoint `/api/transactions`.
     * Menampilkan data dalam format Grid yang rapi.
 
-4.  **Desain Responsif**
+4. **Desain Responsif**
     * Tampilan menyesuaikan layar desktop dan mobile menggunakan CSS Grid dan Media Queries.
     * Indikator Error (Alert) jika koneksi wallet gagal atau API mati.
 
@@ -67,25 +67,14 @@ Aplikasi ini mensimulasikan platform donasi sederhana di mana pengguna dapat:
 ##  Prasyarat (Prerequisites)
 
 Sebelum menjalankan proyek ini, pastikan Anda telah menginstal/memiliki:
-1.  **Node.js** (Versi 16 atau terbaru) & **npm**.
-2.  Browser dengan ekstensi **MetaMask**.
-3.  Akun MetaMask yang terhubung ke **Jaringan Sepolia**.
-4.  (Opsional) Sedikit saldo **Sepolia ETH** (bisa didapat dari faucet) untuk testing transaksi, meskipun untuk *read-only* tidak diperlukan gas fee.
+1. **Node.js** (Versi 16 atau terbaru) & **npm**.
+2. Browser dengan ekstensi **MetaMask**.
+3. Akun MetaMask yang terhubung ke **Jaringan Sepolia**.
 
 
 
 ##  Langkah Instalasi & Menjalankan
 
-Ikuti langkah-langkah berikut secara berurutan:
-
 ### 1. Clone Repository
 ```bash
-git clone [https://github.com/Jakijukyy/uas_pemweb_web3.git)
-
-### 2. Buka di vscode
-
-### 3. Jalankan backend
-cd backend ketikkan "node server.js"
-
-### 4. Jalankan frontend
-cd frontend "npm run dev"
+git clone [https://github.com/Jakijukyy/uas_pemweb_web3.git](https://github.com/Jakijukyy/uas_pemweb_web3.git)
