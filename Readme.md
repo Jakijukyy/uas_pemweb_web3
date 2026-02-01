@@ -59,11 +59,3 @@ Aplikasi ini mensimulasikan platform donasi sederhana di mana pengguna dapat:
     * Indikator Error (Alert) jika koneksi wallet gagal atau API mati.
 
 
-##  Prasyarat (Prerequisites)
-
-Sebelum menjalankan proyek ini, pastikan Anda telah menginstal/memiliki:
-1.  **Node.js** (Versi 16 atau terbaru) & **npm**.
-2.  Browser dengan ekstensi **MetaMask**.
-3.  Akun MetaMask yang terhubung ke **Jaringan Sepolia**.
-4.  (Opsional) Sedikit saldo **Sepolia ETH** (bisa didapat dari faucet) untuk testing transaksi, meskipun untuk *read-only* tidak diperlukan gas fee.
-
