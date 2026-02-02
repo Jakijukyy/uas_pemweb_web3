@@ -3,7 +3,7 @@
 **Mata Kuliah:** Pemrograman Web (INF2101)  
 **Dosen:** Restiadi Bayu Taruno, S.T., M.Eng.  
 
----
+
 
 ##  Identitas Mahasiswa
 * **Nama:** Muhammad Dzaki Yoga Pratama
@@ -14,13 +14,14 @@
 
 
 ##  Deskripsi Proyek
-Proyek ini adalah aplikasi web Full-Stack yang menggabungkan teknologi **Web2 (Node.js/Express)** dan **Web3 (Blockchain Ethereum)**. Aplikasi ini bertujuan untuk mendemonstrasikan bagaimana sebuah website dapat berinteraksi dengan API tradisional sekaligus membaca data dari Smart Contract di jaringan blockchain.
+Proyek ini adalah aplikasi web Full-Stack yang menggabungkan teknologi **Web2 (Node.js/Express)** dan **Web3 (Blockchain Ethereum)**. Aplikasi ini mendemonstrasikan bagaimana website modern berinteraksi dengan API tradisional sekaligus melakukan transaksi langsung ke Smart Contract di jaringan blockchain.
 
-Aplikasi ini mensimulasikan platform donasi sederhana di mana pengguna dapat:
-1. Melihat riwayat transaksi (dari Database/API Server).
-2. Menghubungkan dompet digital (MetaMask).
-3. Melihat saldo ETH di dompet mereka.
-4. Melihat total donasi yang tercatat di Smart Contract (Jaringan Sepolia Testnet).
+Aplikasi **CryptoCharity** ini memungkinkan pengguna untuk:
+1. Menghubungkan dompet digital (**MetaMask**).
+2. Melakukan donasi ETH secara real-time ke Smart Contract.
+3. Membaca riwayat transaksi langsung dari Blockchain (Live).
+4. Mengambil data transaksi tambahan dari REST API (Backend).
+5. Fitur khusus **Withdraw** bagi pemilik kontrak (Owner).
 
 
 
@@ -28,48 +29,25 @@ Aplikasi ini mensimulasikan platform donasi sederhana di mana pengguna dapat:
 
 ### Frontend
 * **React.js (Vite):** Framework UI utama.
-* **Ethers.js (v6):** Library untuk berinteraksi dengan Ethereum Blockchain.
-* **CSS3 (Flexbox & Grid):** Styling responsif.
+* **Ethers.js (v6):** Library interaksi Ethereum.
+* **CSS3 (Custom Properties & Glassmorphism):** Styling modern dan responsif.
 
 ### Backend
-* **Node.js:** Runtime environment.
-* **Express.js:** Framework server untuk membuat REST API.
-* **CORS:** Middleware untuk mengizinkan akses dari frontend.
+* **Node.js & Express.js:** Server REST API untuk data transaksi dummy.
+* **CORS:** Middleware keamanan akses antar-asal.
 
 ### Blockchain
 * **Solidity:** Bahasa pemrograman Smart Contract.
-* **Remix IDE:** Tools untuk deploy contract.
-* **Sepolia Testnet:** Jaringan Ethereum untuk testing.
+* **Sepolia Testnet:** Jaringan Ethereum untuk pengujian transaksi.
+* **Remix IDE:** Deployment & Verifikasi Kontrak.
 
 
 
-##  Fitur Utama
-
-1. **Integrasi MetaMask**
-    * Tombol "Connect Wallet" yang mendeteksi ekstensi MetaMask.
-    * Menampilkan alamat akun (Account Address) yang sedang aktif.
-    * Menampilkan saldo (Balance) akun dalam satuan ETH.
-    
-2. **Interaksi Smart Contract**
-    * Membaca data `totalDonations` langsung dari blockchain secara *real-time*.
-    * Konversi satuan Wei ke Ether secara otomatis.
-
-3. **Backend API Consumption**
-    * Mengambil data dummy transaksi dari endpoint `/api/transactions`.
-    * Menampilkan data dalam format Grid yang rapi.
-
-4. **Desain Responsif**
-    * Tampilan menyesuaikan layar desktop dan mobile menggunakan CSS Grid dan Media Queries.
-    * Indikator Error (Alert) jika koneksi wallet gagal atau API mati.
-
-
-
-##  Prasyarat (Prerequisites)
-
-Sebelum menjalankan proyek ini, pastikan Anda telah menginstal/memiliki:
-1. **Node.js** (Versi 16 atau terbaru) & **npm**.
-2. Browser dengan ekstensi **MetaMask**.
-3. Akun MetaMask yang terhubung ke **Jaringan Sepolia**.
+##  Informasi Smart Contract
+Kontrak telah berhasil dideploy dan diverifikasi pada jaringan Sepolia:
+* **Contract Address:** `0xa6aE45BE75Aa67A698b9708d3e37ff81d8bb33F8`
+* **EVM Version:** Paris
+* **Compiler:** 0.8.18 / 0.8.19
 
 
 
@@ -78,3 +56,6 @@ Sebelum menjalankan proyek ini, pastikan Anda telah menginstal/memiliki:
 ### 1. Clone Repository
 ```bash
 git clone [https://github.com/Jakijukyy/uas_pemweb_web3.git](https://github.com/Jakijukyy/uas_pemweb_web3.git)
+cd uas_web_web3
+cd backend jalankan npm start
+cd frontend jalan npm run dev
